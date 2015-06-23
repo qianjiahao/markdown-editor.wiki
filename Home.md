@@ -1,3 +1,10 @@
+##前提准备
+
+ - npm
+ - bower
+ - node 0.12.x 
+ - angular 1.4x
+
 ##技术栈
 
  - Angular.js [动态更新数据]
